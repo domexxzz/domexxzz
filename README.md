@@ -16,7 +16,7 @@
 
 - 🔭 Building **Sentiara AI** — an on-premise vision-AI security platform running **32 HD CCTV streams 24/7** for a **248-household** community. Backend, control-room dashboard, LINE chatbot and the physical edge racks.
 - 🔐 Shipped a **smart-lock integration** with a Chinese manufacturer (Baoku) — remote unlock, temporary room codes, access history. Live in production.
-- 🏆 **Top 20 national finalist** — PTT Spark Hack Season 2 · **1st Runner-Up (IDEATE)** — Sriracha Hackathon 2026 with *ChivaGo*.
+- 🏆 **Through to the final 12** — PTT Spark Hack Season 2, final pitch January 2027 · **1st Runner-Up (IDEATE)** — Sriracha Hackathon 2026 with *ChivaGo*.
 - 🧳 Available for **co-operative education (full-time): 1 February – 27 May 2027**.
 - 🌱 Currently going deeper on **edge inference** and **real-time video pipelines**.
 - 🗣️ Thai (native) · English (technical reading/writing, patent drafts) · Chinese & Japanese (basic).
